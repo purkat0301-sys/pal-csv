@@ -1,0 +1,5 @@
+4 row(s): 4 error(s), 0 warning(s)
+  PAL-100: error: over-height: row 1: height 200 cm exceeds planning maximum 180 cm
+  PAL-101: error: over-weight: row 2: weight 1200 kg exceeds planning maximum 1000 kg
+  PAL-102: error: missing-height: row 3: height is empty
+  PAL-103: error: bad-number: row 4: not a number: 'heavy'
